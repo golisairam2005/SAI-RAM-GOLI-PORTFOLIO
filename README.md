@@ -1,1 +1,1 @@
-# portfolio
+Hi, I’m G. Lakshmi Sai Ram, a B.Tech Computer Science and Engineering student at NRI Institute of Technology. This is my personal portfolio, where I share my skills, projects, internship and certifications. I enjoy exploring AI, web development and cyber security, and I aim to pursue an MSc in Cyber Security. Feel free to look around and connect with me!
